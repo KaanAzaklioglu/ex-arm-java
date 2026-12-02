@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="arm-grader" version="0.1.0">
-         <artifact name="arm-grader-0.1.0.jar"><sha256 value="6a146521e51f32fa03de1545f7ac4fb84d3088c1398536f6802b60117f077398"/></artifact>
+      <component group="dev.codeblvd" name="arm-grader" version="0.1.1">
+         <artifact name="arm-grader-0.1.1.jar"><sha256 value="97cd3bbe18af8e364903da14cff465689b38825d337cce18029e55bf6bd77639"/></artifact>
       </component>
    </components>
 </verification-metadata>
