@@ -6,6 +6,18 @@ Arm CAD: Codeblvd Arm (self-made), CC BY 4.0 (creativecommons.org/licenses/by/4.
 
 Make a simulated arm swing to a goal angle and hold it there. You write the control code in `Arm.reachGoal`; a hidden grader drives it through several situations and gives you a score out of 100. All angles are in radians: 0 is horizontal and a positive angle raises the arm.
 
+## The real game
+
+The replay CAD is a single-jointed arm from FRC 2023 CHARGED UP. Its claw holds a Cone, and a slice of the Grid stands in front of it: the hybrid floor, the mid and high Cone poles (34 in and 46 in tall) and the two Cube shelves (23.5 in and 35.5 in up).
+
+| Named angle | Goal | Where the wrist is on the CAD |
+| ----------- | ---- | ----------------------------- |
+| STOW | 0 rad | level with the pivot, 0.70 m up |
+| MID | about 0.35 rad | level with the top of the mid Cone pole |
+| HIGH | about 1.2 rad | level with the top of the high Cone pole |
+
+The Grid in the picture is the real size, and a real robot needs an extending arm to reach across it. The grader picks its own goals. The names are only for you.
+
 ## What is in this project
 
 | Path | What it is |
